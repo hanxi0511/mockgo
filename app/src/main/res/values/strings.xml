@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MockGo</string>
+    <string name="nav_map">模拟</string>
+    <string name="nav_route">线路</string>
+    <string name="nav_history">记录</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="title_route_editor">线路编辑</string>
+    <string name="title_movement_settings">移动与模拟参数</string>
+    <string name="title_general_settings">通用设置</string>
+    <string name="title_permissions">权限管理</string>
+    <string name="title_about">关于与说明</string>
+
+    <string name="notif_channel_simulation">位置模拟服务</string>
+    <string name="notif_channel_simulation_desc">持续运行测试位置提供者并显示模拟状态</string>
+    <string name="notif_sim_title">MockGo 位置模拟运行中</string>
+
+    <string name="action_start_sim">开始模拟</string>
+    <string name="action_stop_sim">停止模拟</string>
+    <string name="action_show_joystick">显示摇杆</string>
+    <string name="action_hide_joystick">隐藏摇杆</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_save">保存</string>
+    <string name="action_reset">恢复默认</string>
+
+    <string name="hint_search_place">搜索地点或输入 纬度,经度（如 39.9042,116.4074）</string>
+    <string name="hint_route_name">输入线路名称</string>
+    <string name="disclaimer_notice">仅供开发测试与定位调试使用。应用基于 Android 系统开发者选项中的“模拟位置信息应用”接口工作，系统将保留模拟位置标识（isMock）。请遵守所在地区法律法规及第三方平台规则。</string>
+</resources>

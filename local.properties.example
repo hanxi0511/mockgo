@@ -1,0 +1,2 @@
+# Copy this file to local.properties (gitignored) to bundle your AMap Android SDK key
+AMAP_ANDROID_KEY=your_amap_android_platform_key_here
